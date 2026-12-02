@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LARAIPA — Cervejaria Lara · Em breve</title>
+<meta name="description" content="Quatro amigos, uma cerveja. A LARAIPA, IPA artesanal da Cervejaria Lara, está chegando. Entre na lista de espera.">
+<meta property="og:title" content="LARAIPA — algo está fermentando">
+<meta property="og:description" content="Quatro iniciais. Uma cerveja. Entre na lista de espera da Cervejaria Lara.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600&display=swap">
+<style>
+:root{--bg:#14100d;--ink:#f6ecd8;--amber:#f2a900;--pink:#ff7ab8;--mag:#c2185b;--green:#7ed957;--mut:#b9ad98}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;margin:0;line-height:.95;letter-spacing:2px}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.btn{display:inline-block;background:var(--amber);color:#14100d;border:0;border-radius:999px;padding:16px 34px;font:600 16px Inter,sans-serif;letter-spacing:1px;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover,.btn:focus-visible{transform:translateY(-3px);box-shadow:0 10px 30px rgba(242,169,0,.4);outline:none}
+.btn.alt{background:var(--pink)}
+/* HERO */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;text-align:center;background:radial-gradient(ellipse at 50% 110%,rgba(242,169,0,.35),transparent 60%),radial-gradient(ellipse at 85% 10%,rgba(194,24,91,.35),transparent 50%),var(--bg);overflow:hidden}
+.hero .wrap{position:relative;z-index:2;padding-top:40px;padding-bottom:40px}
+.tag{display:inline-block;border:1px solid var(--amber);color:var(--amber);border-radius:999px;padding:6px 18px;font-size:12px;letter-spacing:4px;margin-bottom:28px}
+.hero h1{font-size:clamp(84px,19vw,230px);background:linear-gradient(180deg,var(--ink) 30%,var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.sub{font-size:clamp(17px,2.4vw,22px);max-width:560px;margin:22px auto 36px;color:var(--mut)}
+.hero p.sub b{color:var(--ink)}
+.bub{position:absolute;bottom:-40px;border-radius:50%;border:1px solid rgba(246,236,216,.35);background:rgba(246,236,216,.06);animation:rise linear infinite}
+@keyframes rise{to{transform:translateY(-115vh) translateX(30px);opacity:0}}
+.scroll{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);font-size:11px;letter-spacing:4px;color:var(--mut);z-index:2}
+/* MARQUEE */
+.mq{background:var(--amber);color:#14100d;overflow:hidden;white-space:nowrap;padding:12px 0}
+.mq div{display:inline-block;font-family:'Bebas Neue',sans-serif;font-size:26px;letter-spacing:5px;animation:slide 28s linear infinite}
+@keyframes slide{to{transform:translateX(-50%)}}
+/* SECTIONS */
+section{padding:110px 0}
+.kick{color:var(--amber);font-size:12px;letter-spacing:5px;margin-bottom:14px}
+h2{font-size:clamp(46px,7vw,84px);margin-bottom:22px}
+.lead{max-width:620px;color:var(--mut);font-size:18px}
+/* MISTERIO */
+.orbs{display:flex;flex-wrap:wrap;gap:22px;margin-top:48px}
+.orb{width:min(220px,44%);aspect-ratio:1;flex:1 1 150px;border-radius:50%;border:2px solid var(--amber);background:transparent;color:var(--amber);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:.4s;font-family:inherit}
+.orb .l{font-family:'Bebas Neue',sans-serif;font-size:110px;line-height:1}
+.orb .n{font-size:15px;letter-spacing:3px;max-height:0;opacity:0;overflow:hidden;transition:.4s}
+.orb.on,.orb:hover,.orb:focus-visible{background:var(--amber);color:#14100d;outline:none}
+.orb.on .n,.orb:hover .n,.orb:focus-visible .n{max-height:30px;opacity:1}
+.hint{margin-top:22px;font-size:13px;letter-spacing:3px;color:var(--mut)}
+/* HISTORIA */
+.story{background:#1c1612;border-top:1px solid #2c231b;border-bottom:1px solid #2c231b}
+.story .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.story blockquote{margin:0;font-size:20px;border-left:3px solid var(--amber);padding-left:24px}
+.story blockquote p{margin:0 0 18px}
+.names{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:4px;color:var(--amber)}
+/* CERVEJAS */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:48px}
+.card{border-radius:28px;padding:42px 34px;min-height:380px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.card h3{font-size:68px}
+.card ul{list-style:none;padding:0;margin:16px 0 0;font-size:15px;letter-spacing:2px}
+.c1{background:linear-gradient(160deg,#2b2113,#14100d);border:1px solid var(--amber)}
+.c1 h3,.c1 .k{color:var(--amber)}
+.c2{background:linear-gradient(160deg,var(--mag),#5d0b2c);border:1px solid var(--pink)}
+.c2 .k{color:var(--green)}
+.fruit{position:absolute;right:-40px;top:-40px;width:190px;height:190px;border-radius:50%;background:radial-gradient(circle,#2a0a18 0 2px,transparent 3px) 0 0/16px 16px,#fff;border:10px solid var(--green);opacity:.9;animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.soon{display:inline-block;margin-top:18px;border:1px dashed currentColor;border-radius:999px;padding:4px 14px;font-size:11px;letter-spacing:3px}
+/* CTA */
+.cta{text-align:center;background:radial-gradient(ellipse at 50% 0,rgba(242,169,0,.25),transparent 60%)}
+.cta .lead{margin:0 auto 34px}
+footer{padding:36px 0;text-align:center;font-size:12px;color:var(--mut);border-top:1px solid #2c231b}
+/* MODAL */
+dialog{border:1px solid var(--amber);border-radius:24px;background:#1c1612;color:var(--ink);padding:34px;max-width:440px;width:92%}
+dialog::backdrop{background:rgba(0,0,0,.75)}
+dialog h3{font-size:44px;color:var(--amber);margin-bottom:8px}
+label{display:block;font-size:13px;letter-spacing:1px;margin:16px 0 6px}
+input[type=text],input[type=email]{width:100%;padding:14px;border-radius:12px;border:1px solid #4a3b2c;background:#14100d;color:var(--ink);font:16px Inter,sans-serif}
+input:focus{outline:2px solid var(--amber)}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--mut);margin:16px 0 22px}
+.close{float:right;background:none;border:0;color:var(--mut);font-size:26px;cursor:pointer}
+#msg{margin:14px 0 0;font-size:14px;min-height:22px}
+.rv{opacity:0;transform:translateY(30px);transition:.8s}.rv.in{opacity:1;transform:none}
+@media(max-width:760px){.story .wrap,.cards{grid-template-columns:1fr}section{padding:76px 0}.orb .l{font-size:78px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="tag">CERVEJARIA LARA · EM BREVE</div>
+    <h1>LARAIPA</h1>
+    <p class="sub">Quatro amigos. Uma cerveja. <b>Algo está fermentando</b> e você está prestes a descobrir o quê.</p>
+    <button class="btn" data-open>ENTRAR NA LISTA DE ESPERA</button>
+  </div>
+  <div class="scroll">ROLE PARA DESCOBRIR ↓</div>
+</header>
+
+<div class="mq" aria-hidden="true"><div>EM BREVE · LATA 473 ML · IPA ARTESANAL · CERVEJARIA LARA · EM BREVE · LATA 473 ML · IPA ARTESANAL · CERVEJARIA LARA · EM BREVE · LATA 473 ML · IPA ARTESANAL · CERVEJARIA LARA · EM BREVE · LATA 473 ML · IPA ARTESANAL · CERVEJARIA LARA ·&nbsp;</div></div>
+
+<section id="misterio">
+  <div class="wrap rv">
+    <div class="kick">UM ENIGMA NO NOME</div>
+    <h2>L · A · R · A</h2>
+    <p class="lead">Não é só um nome bonito. Cada letra guarda alguém. Toque nos círculos e descubra quem está por trás da Cervejaria Lara.</p>
+    <div class="orbs">
+      <button class="orb" aria-pressed="false"><span class="l">L</span><span class="n">LORENA</span></button>
+      <button class="orb" aria-pressed="false"><span class="l">A</span><span class="n">ALLISON</span></button>
+      <button class="orb" aria-pressed="false"><span class="l">R</span><span class="n">RODRIGO</span></button>
+      <button class="orb" aria-pressed="false"><span class="l">A</span><span class="n">ADRIANA</span></button>
+    </div>
+    <div class="hint">TOQUE NAS LETRAS</div>
+  </div>
+</section>
+
+<section class="story" id="historia">
+  <div class="wrap">
+    <div class="rv">
+      <div class="kick">NOSSA HISTÓRIA</div>
+      <h2>A MESA<br>VIROU<br>CERVEJARIA</h2>
+    </div>
+    <blockquote class="rv">
+      <p>Quatro amigos apaixonados por cerveja e por viagens decidiram eternizar os momentos vividos juntos.</p>
+      <p>Cada viagem rendia uma história, e cada história pedia um brinde. Foi assim que a mesa de amigos virou cervejaria: um lugar para dividir, brindar e deixar a amizade cada vez mais forte.</p>
+      <p class="names">LORENA · ALLISON · RODRIGO · ADRIANA</p>
+    </blockquote>
+  </div>
+</section>
+
+<section id="cervejas">
+  <div class="wrap">
+    <div class="rv">
+      <div class="kick">O QUE VEM POR AÍ</div>
+      <h2>DUAS IPAS.<br>UM BRINDE.</h2>
+      <p class="lead">Artesanais, feitas para serem divididas entre amigos. Os detalhes completos serão revelados em breve.</p>
+    </div>
+    <div class="cards">
+      <article class="card c1 rv">
+        <div><div class="kick k">IPA ARTESANAL</div><h3>LARAIPA</h3>
+        <p>Amargor marcante e aroma de lúpulo, para quem gosta de uma IPA de verdade.</p>
+        <ul class="k"><li>7% VOL.</li><li>LATA 473 ML</li></ul></div>
+        <span class="soon k">DETALHES EM BREVE</span>
+      </article>
+      <article class="card c2 rv">
+        <div class="fruit" aria-hidden="true"></div>
+        <div><div class="kick k">IPA COM PITAIA</div><h3>LARAIPA<br>PITAIA</h3>
+        <p>O amargor do lúpulo encontra a pitaia, em um toque tropical que pede um brinde.</p>
+        <ul><li>LATA 473 ML</li></ul></div>
+        <span class="soon">DETALHES EM BREVE</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="lista">
+  <div class="wrap rv">
+    <div class="kick">SEJA DOS PRIMEIROS</div>
+    <h2>ENTRE NA<br>LISTA DE ESPERA</h2>
+    <p class="lead">Deixe seu e-mail e avisamos quando a LARAIPA chegar.</p>
+    <button class="btn alt" data-open>QUERO SER AVISADO</button>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Cervejaria Lara · Conteúdo destinado a maiores de 18 anos · Se beber, não dirija.</div>
+</footer>
+
+<dialog id="wl" aria-labelledby="wlt">
+  <button class="close" aria-label="Fechar" id="x">×</button>
+  <h3 id="wlt">LISTA DE ESPERA</h3>
+  <p style="margin:0;color:var(--mut)">Avisamos você assim que a LARAIPA chegar.</p>
+  <form id="f">
+    <label for="nome">Nome (opcional)</label>
+    <input type="text" id="nome" name="nome" autocomplete="name">
+    <label for="email">E-mail</label>
+    <input type="email" id="email" name="email" required autocomplete="email">
+    <div class="chk"><input type="checkbox" id="maior" required><label for="maior" style="margin:0">Tenho 18 anos ou mais e aceito receber avisos da Cervejaria Lara.</label></div>
+    <button class="btn" type="submit" style="width:100%">ENTRAR NA LISTA</button>
+    <p id="msg" role="status" aria-live="polite"></p>
+  </form>
+</dialog>
+
+<script>
+/* ===== CONFIGURAÇÃO DA LISTA DE ESPERA =====
+   Preencha UMA das opções abaixo antes de publicar:
+   FORM_ENDPOINT: URL de um serviço de formulário (ex.: Formspree). Recebe POST com nome e e-mail.
+   EMAIL: se não houver serviço, o botão abre o e-mail do visitante já endereçado a você. */
+const CONFIG = { FORM_ENDPOINT: "", EMAIL: "" };
+
+const dlg = document.getElementById('wl'), msg = document.getElementById('msg');
+document.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => { msg.textContent=''; dlg.showModal(); }));
+document.getElementById('x').addEventListener('click', () => dlg.close());
+dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+
+document.getElementById('f').addEventListener('submit', async e => {
+  e.preventDefault();
+  const nome = document.getElementById('nome').value.trim(), email = document.getElementById('email').value.trim();
+  if (CONFIG.FORM_ENDPOINT) {
+    msg.textContent = 'Enviando...';
+    try {
+      const r = await fetch(CONFIG.FORM_ENDPOINT, { method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify({nome, email, origem:'landing-laraipa'}) });
+      if (!r.ok) throw new Error();
+      msg.style.color = 'var(--green)'; msg.textContent = 'Pronto! Você está na lista. Saúde! 🍻';
+      e.target.reset();
+    } catch { msg.style.color = 'var(--pink)'; msg.textContent = 'Não foi possível enviar agora. Tente novamente em instantes.'; }
+  } else if (CONFIG.EMAIL) {
+    const s = encodeURIComponent('Lista de espera LARAIPA'), b = encodeURIComponent('Quero entrar na lista de espera.\nNome: ' + nome + '\nE-mail: ' + email);
+    location.href = 'mailto:' + CONFIG.EMAIL + '?subject=' + s + '&body=' + b;
+  } else {
+    msg.style.color = 'var(--pink)'; msg.textContent = 'Lista ainda não configurada: preencha CONFIG no código da página.';
+  }
+});
+
+document.querySelectorAll('.orb').forEach(o => o.addEventListener('click', () => {
+  const on = o.classList.toggle('on'); o.setAttribute('aria-pressed', on);
+}));
+
+const hero = document.querySelector('.hero');
+for (let i = 0; i < 16; i++) {
+  const s = document.createElement('span'), d = 10 + Math.random() * 46;
+  s.className = 'bub'; s.style.cssText = `width:${d}px;height:${d}px;left:${Math.random()*100}%;animation-duration:${9+Math.random()*12}s;animation-delay:${-Math.random()*14}s`;
+  hero.appendChild(s);
+}
+
+const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { threshold: .15 });
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
